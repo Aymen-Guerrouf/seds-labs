@@ -1,0 +1,16 @@
+# Core notebook environment for SEDS Lab 6
+# Python 3.11+ recommended. On Debian/Ubuntu, use a virtual environment:
+#   python -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+pandas>=2.2,<3
+numpy>=1.26,<3
+matplotlib>=3.6
+seaborn>=0.13
+plotly>=5.24
+missingno>=0.5
+ydata-profiling>=4.10
+pycountry>=22.3
+pycountry-convert>=0.7
+ipykernel>=6.29
+jupyterlab>=4.0
+nbconvert>=7.0

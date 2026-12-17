@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Tooling / OS
+.gradio/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+~$*
+
+# Archives (deliverables are unpacked)
+*.zip
+*.rar
+*.7z
+
+# Generated W&B run logs
+wandb/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
